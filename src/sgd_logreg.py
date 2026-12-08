@@ -109,7 +109,9 @@ def aggregate(sc, parts, w, b, frac, salt, pos_weight=1.0):
 
 class DistributedLogReg:
     def __init__(self, l2=1e-4, lr=0.5, lr_decay=0.02, batch_fraction=0.05,
-                 max_steps=200, eval_every=5, patience=8, pos_weight=1.0, seed=42):
+                 max_steps=200, eval_every=5, patience=8, pos_weight=1.0, seed=42,
+                 n_partitions=16):
+        self.n_partitions = n_partitions
         self.l2 = l2
         self.lr = lr
         self.lr_decay = lr_decay
@@ -123,14 +125,14 @@ class DistributedLogReg:
     def params(self):
         return {k: getattr(self, k) for k in (
             "l2", "lr", "lr_decay", "batch_fraction", "max_steps",
-            "eval_every", "patience", "pos_weight", "seed")}
+            "eval_every", "patience", "pos_weight", "seed", "n_partitions")}
 
     def fit(self, train_df, valid_df=None):
         sc = train_df.sparkSession.sparkContext
 
         # --- подготовка: числовые разделы + стандартизация (по обучающей части!) ---
         t0 = time.perf_counter()
-        raw = prepare_partitions(train_df).cache()
+        raw = prepare_partitions(train_df.coalesce(self.n_partitions)).cache()
         mean, std = compute_moments(raw)
         self.mean_, self.std_ = mean, std
         train = standardize(raw, mean, std).cache()
@@ -139,7 +141,9 @@ class DistributedLogReg:
         raw.unpersist()
         valid = None
         if valid_df is not None:
-            valid = standardize(prepare_partitions(valid_df), mean, std).cache()
+            valid = standardize(
+                prepare_partitions(valid_df.coalesce(self.n_partitions)), mean, std
+            ).cache()
             valid.count()
         self.prepare_seconds_ = time.perf_counter() - t0
         self.n_train_ = n_train
