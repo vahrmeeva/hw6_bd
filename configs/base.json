@@ -35,13 +35,14 @@
       "maxBins": 64,
       "minInstancesPerNode": 10,
       "bootstrap": true,
-      "subsamplingRate": 1.0,
+      "subsamplingRate": 0.1,
       "featureSubsetStrategy": "sqrt"
     },
     "grid": {
       "maxDepth": [
-        6,
-        10
+        10,
+        12,
+        14
       ],
       "numTrees": [
         20,

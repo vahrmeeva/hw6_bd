@@ -1,5 +1,5 @@
 stage,seconds,n_rows
-generate_and_cache_splits,7.997,1000000
-study_sampling,40.265,
-grid,38.67,
-final_test_transform,0.449,
+generate_and_cache_splits,7.179,1000000
+study_sampling,36.789,
+grid,102.79,
+final_test_transform,0.44,
