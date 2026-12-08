@@ -17,14 +17,36 @@
     }
   },
   "sgd": {
-    "l2": 0.0001,
-    "lr": 4.0,
+    "l2": 1e-05,
+    "lr": 32.0,
     "lr_decay": 0.01,
     "batch_fraction": 0.05,
     "max_steps": 300,
     "eval_every": 5,
     "patience": 6,
     "pos_weight": 1.0,
-    "n_partitions": 16
+    "n_partitions": 8
+  },
+  "forest": {
+    "n_partitions": 8,
+    "base": {
+      "numTrees": 30,
+      "maxDepth": 8,
+      "maxBins": 64,
+      "minInstancesPerNode": 10,
+      "bootstrap": true,
+      "subsamplingRate": 1.0,
+      "featureSubsetStrategy": "sqrt"
+    },
+    "grid": {
+      "maxDepth": [
+        6,
+        10
+      ],
+      "numTrees": [
+        20,
+        50
+      ]
+    }
   }
 }

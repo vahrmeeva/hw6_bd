@@ -91,3 +91,14 @@ def env_info(spark=None):
     if spark is not None:
         info["spark_conf"] = dict(sorted(spark.sparkContext.getConf().getAll()))
     return info
+
+def write_csv(rows, path):
+    fields = []
+    for r in rows:
+        for k in r:
+            if k not in fields:
+                fields.append(k)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
