@@ -1,0 +1,30 @@
+{
+  "splits": {
+    "train": {
+      "rows": 699997,
+      "positives": 314617,
+      "pos_rate": 0.44945478337764305,
+      "distinct_ids": 699997,
+      "n_partitions": 200
+    },
+    "valid": {
+      "rows": 149816,
+      "positives": 67159,
+      "pos_rate": 0.44827655257115395,
+      "distinct_ids": 149816,
+      "n_partitions": 200
+    },
+    "test": {
+      "rows": 150187,
+      "positives": 67421,
+      "pos_rate": 0.44891368760278855,
+      "distinct_ids": 150187,
+      "n_partitions": 200
+    }
+  },
+  "disjoint": {
+    "total_rows": 1000000,
+    "distinct_ids_total": 1000000,
+    "ok": true
+  }
+}

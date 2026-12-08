@@ -1,0 +1,8 @@
+stage,seconds,n_rows,steps,best_step
+generate_and_cache_splits,10.984,1000000,,
+sgd_fit_total,396.509,,,
+sgd_prepare,10.509,,,
+sgd_train_loop,385.977,,200,200
+sgd_score_test,2.221,,,
+spark_lr_fit,5.294,,,
+spark_lr_score_test,0.696,,,
