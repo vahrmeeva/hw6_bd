@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "results_dir": "results/raw",
+  "spark": {
+    "app_name": "hw6_bd",
+    "master": "local[8]",
+    "driver_memory": "5g",
+    "shuffle_partitions": 64
+  },
+  "data": {
+    "n_rows": 10000000,
+    "n_partitions": 200,
+    "pos_threshold": 2.0,
+    "split": {
+      "train_upper": 70,
+      "valid_upper": 85
+    }
+  },
+  "sgd": {
+    "l2": 1e-05,
+    "lr": 32.0,
+    "lr_decay": 0.01,
+    "batch_fraction": 0.05,
+    "max_steps": 300,
+    "eval_every": 5,
+    "patience": 6,
+    "pos_weight": 1.0,
+    "n_partitions": 32
+  },
+  "forest": {
+    "n_partitions": 8,
+    "base": {
+      "numTrees": 30,
+      "maxDepth": 8,
+      "maxBins": 64,
+      "minInstancesPerNode": 10,
+      "bootstrap": true,
+      "subsamplingRate": 0.1,
+      "featureSubsetStrategy": "sqrt"
+    },
+    "grid": {
+      "maxDepth": [
+        10,
+        12,
+        14
+      ],
+      "numTrees": [
+        20,
+        50
+      ]
+    }
+  }
+}

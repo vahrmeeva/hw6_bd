@@ -1,0 +1,23 @@
+{
+  "train": {
+    "rows": 6998732,
+    "positives": 593715,
+    "pos_rate": 0.08483179524519584,
+    "distinct_ids": 6998732,
+    "n_partitions": 200
+  },
+  "valid": {
+    "rows": 1499922,
+    "positives": 126932,
+    "pos_rate": 0.08462573387149465,
+    "distinct_ids": 1499922,
+    "n_partitions": 200
+  },
+  "test": {
+    "rows": 1501346,
+    "positives": 127243,
+    "pos_rate": 0.08475261531985298,
+    "distinct_ids": 1501346,
+    "n_partitions": 200
+  }
+}
