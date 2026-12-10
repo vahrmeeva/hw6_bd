@@ -17,7 +17,7 @@ from pyspark.ml.classification import RandomForestClassifier
 from pyspark.ml.functions import vector_to_array
 
 from src.data import make_dataset, split_dataset
-from src.metrics import evaluate_scores
+from src.evaluate import evaluate_scores
 from src.spark_utils import get_spark
 from src.utils import (ROOT, Timings, apply_overrides, env_info, load_config,
                        save_json, write_csv)

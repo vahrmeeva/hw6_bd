@@ -53,3 +53,26 @@ def evaluate_scores(scored, prob_col="prob", label_col="label", threshold=0.5, n
             for c in cal
         ],
     }
+
+def threshold_table(scored, thresholds, prob_col="prob", label_col="label"):
+    """precision / recall / F1 при каждом пороге за один проход по данным."""
+    y = F.col(label_col)
+    aggs = [F.sum(y).alias("pos"), F.count("*").alias("n")]
+    for i, t in enumerate(thresholds):
+        pred = (F.col(prob_col) >= t).cast("double")
+        aggs += [F.sum(pred).alias(f"pp_{i}"), F.sum(pred * y).alias(f"tp_{i}")]
+    r = scored.agg(*aggs).first()
+    rows = []
+    for i, t in enumerate(thresholds):
+        pp, tp = r[f"pp_{i}"] or 0.0, r[f"tp_{i}"] or 0.0
+        precision = tp / pp if pp else 0.0
+        recall = tp / r["pos"] if r["pos"] else 0.0
+        f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
+        rows.append({"threshold": round(float(t), 4), "precision": precision,
+                     "recall": recall, "f1": f1, "predicted_pos_rate": pp / r["n"]})
+    return rows
+
+
+def best_f1_threshold(rows):
+    """Порог с максимальным F1 (при равенстве ближайший к 0.5); выбирается по valid."""
+    return max(rows, key=lambda r: (r["f1"], -abs(r["threshold"] - 0.5)))["threshold"]

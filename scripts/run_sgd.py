@@ -11,8 +11,8 @@ from pyspark.ml.classification import LogisticRegression
 from pyspark.ml.functions import vector_to_array
 
 from src.data import describe_splits, make_dataset, split_dataset
-from src.metrics import evaluate_scores
-from src.sgd_logreg import DistributedLogReg
+from src.evaluate import evaluate_scores
+from src.distributed_logreg import DistributedLogReg
 from src.spark_utils import get_spark
 from src.utils import (ROOT, Timings, apply_overrides, env_info, load_config,
                        save_json)

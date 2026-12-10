@@ -15,8 +15,8 @@ from pyspark.ml.classification import LogisticRegression
 from pyspark.ml.functions import vector_to_array
 
 from src.data import make_dataset, split_dataset
-from src.metrics import evaluate_scores
-from src.sgd_logreg import DistributedLogReg
+from src.evaluate import evaluate_scores
+from src.distributed_logreg import DistributedLogReg
 from src.spark_utils import get_spark
 from src.utils import ROOT, apply_overrides, env_info, load_config, save_json
 
@@ -44,7 +44,7 @@ def write_csv(rows, path):
 
 def run_one(train, valid, seed, params):
     m = DistributedLogReg(seed=seed, **params).fit(train, valid)
-    curve = [(h["step"], h["valid_loss"]) for h in m.history_ if "valid_loss" in h]
+    curve = [(h["iteration"], h["validation_loss"]) for h in m.history_ if "validation_loss" in h]
     finite = [v for _, v in curve if np.isfinite(v)]
     step_s = [h["step_seconds"] for h in m.history_[2:]] or [m.history_[0]["step_seconds"]]
     row = {
@@ -97,7 +97,7 @@ def main():
                    "gap_to_spark_lr": round(row["best_valid_loss"] - ref_loss, 5)}
             rows.append(row)
             curves[sweep].append((label, curve))
-            curve_rows += [{"sweep": sweep, "setting": label, "step": s, "valid_loss": v}
+            curve_rows += [{"sweep": sweep, "setting": label, "step": s, "validation_loss": v}
                            for s, v in curve]
             print(row)
 

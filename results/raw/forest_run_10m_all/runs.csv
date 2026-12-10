@@ -1,0 +1,5 @@
+stage,tag,numTrees,maxDepth,maxBins,minInstancesPerNode,bootstrap,subsamplingRate,featureSubsetStrategy,fit_s,transform_s,eval_s,total_nodes,valid_pr_auc,valid_roc_auc,valid_logloss,valid_ece
+grid,depth12_trees20,20,12,64,10,True,0.1,all,112.06,2.99,6.38,39254,0.96174,0.99607,0.04608,0.00509
+grid,depth12_trees50,50,12,64,10,True,0.1,all,347.12,3.55,2.81,97088,0.9631,0.99622,0.04564,0.0055
+grid,depth14_trees20,20,14,64,10,True,0.1,all,126.64,1.85,2.51,66058,0.96718,0.99661,0.04253,0.00402
+grid,depth14_trees50,50,14,64,10,True,0.1,all,421.24,3.64,3.77,165604,0.96837,0.99675,0.04201,0.00443

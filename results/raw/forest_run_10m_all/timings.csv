@@ -1,0 +1,4 @@
+stage,seconds,n_rows
+generate_and_cache_splits,26.426,10000000
+grid,1034.686,
+final_test_transform,4.19,
