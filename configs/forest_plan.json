@@ -1,0 +1,12 @@
+{
+  "primary_metric": "PR-AUC на valid; при равенстве меньшая logloss",
+  "selection_data": "только valid, test в подборе не участвует",
+  "subsamplingRate_fixed": 0.1,
+  "grid": {"numTrees": [20, 50], "maxDepth": [12, 14], "featureSubsetStrategy": ["sqrt", "all"]},
+  "maxBins": {"value": 64,
+              "justification": "признаки равномерны на [0,1): 64 равночастотные корзины дают шаг порога около 1.6% диапазона, для sin(6*x3) (около двух периодов) достаточно; влияние проверяется отдельно на {16, 32, 64, 128}"},
+  "fixed": {"minInstancesPerNode": 10, "bootstrap": true, "impurity": "gini", "seed": 42, "n_rows": 10000000},
+  "resource_budget": {"spark": "local[8]", "driver_memory": "7g", "wsl_memory": "10GB", "partitions": 8,
+                      "max_total_minutes": 120, "max_minutes_per_fit": 25},
+  "note": "половина сетки (strategy=sqrt) выполнена в прогоне forest_run_10m до фиксации этого файла; вторая половина (strategy=all) запускается после него"
+}
