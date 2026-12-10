@@ -1,0 +1,238 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/08 19:07:01 WARN Utils: Your hostname, LAPTOP-VJJ4GAJ8, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/08 19:07:01 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/pyspark/testing/utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/08 19:07:02 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 0:>                                                          (0 + 8) / 8][Stage 1:>                                                        (0 + 8) / 200][Stage 1:==>                                                      (8 + 8) / 200][Stage 1:====>                                                   (16 + 8) / 200][Stage 1:======>                                                 (24 + 8) / 200][Stage 1:=========>                                              (34 + 8) / 200][Stage 1:============>                                           (46 + 8) / 200][Stage 1:===============>                                        (56 + 8) / 200][Stage 1:==================>                                     (66 + 8) / 200][Stage 1:======================>                                 (80 + 8) / 200][Stage 1:==========================>                             (95 + 8) / 200][Stage 1:============================>                          (104 + 8) / 200][Stage 1:================================>                      (119 + 8) / 200][Stage 1:====================================>                  (132 + 8) / 200][Stage 1:=======================================>               (143 + 8) / 200][Stage 1:===========================================>           (159 + 8) / 200][Stage 1:================================================>      (175 + 8) / 200][Stage 1:==================================================>    (183 + 8) / 200]                                                                                [Stage 3:>                                                          (0 + 8) / 8][Stage 3:=======>                                                   (1 + 7) / 8][Stage 3:============================================>              (6 + 2) / 8][Stage 4:==>                                                      (8 + 8) / 200][Stage 4:====>                                                   (16 + 8) / 200][Stage 4:========>                                               (32 + 8) / 200][Stage 4:=============>                                          (47 + 8) / 200][Stage 4:===============>                                        (56 + 8) / 200][Stage 4:====================>                                   (72 + 8) / 200][Stage 4:========================>                               (87 + 8) / 200][Stage 4:==========================>                             (95 + 8) / 200][Stage 4:=============================>                         (109 + 8) / 200][Stage 4:==================================>                    (126 + 8) / 200][Stage 4:=======================================>               (142 + 8) / 200][Stage 4:===========================================>           (159 + 8) / 200][Stage 4:===============================================>       (174 + 8) / 200][Stage 4:====================================================>  (190 + 8) / 200]                                                                                [Stage 6:>                                                          (0 + 8) / 8][Stage 7:======>                                                 (24 + 8) / 200][Stage 7:===========>                                            (40 + 8) / 200][Stage 7:===============>                                        (56 + 8) / 200][Stage 7:======================>                                 (79 + 8) / 200][Stage 7:=========================>                              (92 + 8) / 200][Stage 7:=============================>                         (109 + 8) / 200][Stage 7:===================================>                   (128 + 8) / 200][Stage 7:===========================================>           (157 + 8) / 200][Stage 7:=================================================>     (181 + 8) / 200]                                                                                [Stage 15:>                                                         (0 + 8) / 8]                                                                                [Stage 17:>                                                         (0 + 8) / 8]                                                                                [Stage 20:>                                                         (0 + 8) / 8]26/12/08 19:07:44 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_171 in memory.
+26/12/08 19:07:44 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_172 in memory.
+26/12/08 19:07:44 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_168 in memory.
+26/12/08 19:07:44 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_167 in memory.
+26/12/08 19:07:44 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_174 in memory.
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_171 in memory! (computed 504.0 B so far)
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_167 in memory! (computed 504.0 B so far)
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_168 in memory! (computed 504.0 B so far)
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_174 in memory! (computed 504.0 B so far)
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_172 in memory! (computed 504.0 B so far)
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_193 in memory! (computed 3.9 MiB so far)
+26/12/08 19:07:45 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_196 in memory.
+26/12/08 19:07:45 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_199 in memory.
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_192 in memory! (computed 1133.8 KiB so far)
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_196 in memory! (computed 504.0 B so far)
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_199 in memory! (computed 504.0 B so far)
+26/12/08 19:07:45 WARN MemoryStore: Failed to reserve initial memory threshold of 1024.0 KiB for computing block rdd_8_198 in memory.
+26/12/08 19:07:45 WARN MemoryStore: Not enough space to cache rdd_8_198 in memory! (computed 504.0 B so far)
+[Stage 20:=======>                                                  (1 + 7) / 8][Stage 20:=====================>                                    (3 + 5) / 8]                                                                                [Stage 23:>                                                         (0 + 8) / 8][Stage 23:==================================================>       (7 + 1) / 8]                                                                                [Stage 26:>                                                         (0 + 8) / 8][Stage 26:=====================>                                    (3 + 5) / 8]                                                                                [Stage 29:>                                                         (0 + 8) / 8][Stage 29:=======>                                                  (1 + 7) / 8]                                                                                [Stage 32:>                                                         (0 + 8) / 8][Stage 32:====================================>                     (5 + 3) / 8]                                                                                [Stage 35:>                                                         (0 + 8) / 8][Stage 35:=====================>                                    (3 + 5) / 8]                                                                                [Stage 38:>                                                         (0 + 8) / 8][Stage 38:==============>                                           (2 + 6) / 8][Stage 38:====================================>                     (5 + 3) / 8]                                                                                26/12/08 19:09:24 WARN DAGScheduler: Broadcasting large task binary with size 1908.8 KiB
+[Stage 41:>                                                         (0 + 8) / 8][Stage 41:==============>                                           (2 + 6) / 8][Stage 41:==================================================>       (7 + 1) / 8]                                                                                26/12/08 19:10:05 WARN DAGScheduler: Broadcasting large task binary with size 3.5 MiB
+[Stage 44:>                                                         (0 + 8) / 8][Stage 44:=======>                                                  (1 + 7) / 8][Stage 44:====================================>                     (5 + 3) / 8][Stage 44:===========================================>              (6 + 2) / 8][Stage 44:==================================================>       (7 + 1) / 8]26/12/08 19:10:53 WARN DAGScheduler: Broadcasting large task binary with size 1033.9 KiB
+                                                                                26/12/08 19:10:54 WARN DAGScheduler: Broadcasting large task binary with size 6.5 MiB
+[Stage 47:>                                                         (0 + 8) / 8][Stage 47:=======>                                                  (1 + 7) / 8][Stage 47:=====================>                                    (3 + 5) / 8][Stage 47:=============================>                            (4 + 4) / 8][Stage 47:====================================>                     (5 + 3) / 8][Stage 47:===========================================>              (6 + 2) / 8][Stage 47:==================================================>       (7 + 1) / 8]26/12/08 19:11:54 WARN DAGScheduler: Broadcasting large task binary with size 1823.5 KiB
+[Stage 48:=======>                                                  (1 + 7) / 8]                                                                                26/12/08 19:11:56 WARN DAGScheduler: Broadcasting large task binary with size 11.5 MiB
+[Stage 50:>                                                         (0 + 8) / 8][Stage 50:=======>                                                  (1 + 7) / 8][Stage 50:=====================>                                    (3 + 5) / 8][Stage 50:===========================================>              (6 + 2) / 8]26/12/08 19:12:59 WARN DAGScheduler: Broadcasting large task binary with size 2.9 MiB
+[Stage 51:>                                                         (0 + 8) / 8]                                                                                [Stage 53:>                                                         (0 + 0) / 8]26/12/08 19:13:01 WARN DAGScheduler: Broadcasting large task binary with size 18.8 MiB
+[Stage 53:>                                                         (0 + 8) / 8][Stage 53:>                                                         (0 + 8) / 8][Stage 53:=======>                                                  (1 + 7) / 8][Stage 53:=====================>                                    (3 + 5) / 8][Stage 53:=============================>                            (4 + 4) / 8][Stage 53:==================================================>       (7 + 1) / 8]26/12/08 19:14:12 WARN DAGScheduler: Broadcasting large task binary with size 4.1 MiB
+[Stage 54:>                                                         (0 + 8) / 8]                                                                                [Stage 56:>                                                         (0 + 0) / 8]26/12/08 19:14:17 WARN DAGScheduler: Broadcasting large task binary with size 27.9 MiB
+[Stage 56:>                                                         (0 + 8) / 8][Stage 56:>                                                         (0 + 8) / 8][Stage 56:=======>                                                  (1 + 7) / 8][Stage 56:==============>                                           (2 + 6) / 8][Stage 56:=====================>                                    (3 + 5) / 8][Stage 56:=============================>                            (4 + 4) / 8][Stage 56:===========================================>              (6 + 2) / 8]26/12/08 19:15:34 WARN DAGScheduler: Broadcasting large task binary with size 5.2 MiB
+[Stage 57:>                                                         (0 + 8) / 8][Stage 57:=============================>                            (4 + 4) / 8]                                                                                [Stage 59:>                                                         (0 + 0) / 8]26/12/08 19:15:40 WARN DAGScheduler: Broadcasting large task binary with size 37.7 MiB
+[Stage 59:>                                                         (0 + 8) / 8]26/12/08 19:16:08 ERROR Executor: Exception in task 3.0 in stage 59.0 (TID 869)
+java.lang.OutOfMemoryError: Java heap space
+26/12/08 19:16:08 ERROR Utils: Uncaught exception in thread driver-heartbeater
+java.lang.OutOfMemoryError: Java heap space
+	at org.apache.spark.metrics.SingleValueExecutorMetricType.getMetricValues(ExecutorMetricType.scala:46)
+	at org.apache.spark.metrics.SingleValueExecutorMetricType.getMetricValues$(ExecutorMetricType.scala:45)
+	at org.apache.spark.metrics.MemoryManagerExecutorMetricType.getMetricValues(ExecutorMetricType.scala:54)
+	at org.apache.spark.executor.ExecutorMetrics$.$anonfun$getCurrentMetrics$1(ExecutorMetrics.scala:103)
+	at org.apache.spark.executor.ExecutorMetrics$.$anonfun$getCurrentMetrics$1$adapted(ExecutorMetrics.scala:102)
+	at org.apache.spark.executor.ExecutorMetrics$$$Lambda$3126/0x000076ff25026d70.apply(Unknown Source)
+	at scala.collection.immutable.Vector.foreach(Vector.scala:2125)
+	at org.apache.spark.executor.ExecutorMetrics$.getCurrentMetrics(ExecutorMetrics.scala:102)
+	at org.apache.spark.SparkContext.reportHeartBeat(SparkContext.scala:2976)
+	at org.apache.spark.SparkContext.$anonfun$new$26(SparkContext.scala:625)
+	at org.apache.spark.SparkContext$$Lambda$861/0x000076ff24556450.apply$mcV$sp(Unknown Source)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1963)
+	at org.apache.spark.Heartbeater$$anon$1.run(Heartbeater.scala:46)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/08 19:16:08 ERROR SparkUncaughtExceptionHandler: Uncaught exception in thread Thread[Executor task launch worker for task 3.0 in stage 59.0 (TID 869),5,main]
+java.lang.OutOfMemoryError: Java heap space
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+26/12/08 19:16:08 ERROR TaskSetManager: Task 3 in stage 59.0 failed 1 times; aborting job
+26/12/08 19:16:08 ERROR Instrumentation: org.apache.spark.SparkException: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$3(DAGScheduler.scala:4568)
+	at scala.Option.getOrElse(Option.scala:201)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:4568)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:4560)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:4560)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:2054)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:2054)
+	at scala.Option.foreach(Option.scala:437)
+	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:2054)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:4839)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:4767)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:4756)
+	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:50)
+	at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:1549)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2499)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2520)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2539)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2564)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$1(RDD.scala:1123)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:169)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:134)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:467)
+	at org.apache.spark.rdd.RDD.collect(RDD.scala:1122)
+	at org.apache.spark.rdd.PairRDDFunctions.$anonfun$collectAsMap$1(PairRDDFunctions.scala:740)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:169)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:134)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:467)
+	at org.apache.spark.rdd.PairRDDFunctions.collectAsMap(PairRDDFunctions.scala:739)
+	at org.apache.spark.ml.tree.impl.RandomForest$.findBestSplits(RandomForest.scala:751)
+	at org.apache.spark.ml.tree.impl.RandomForest$.runBagged(RandomForest.scala:228)
+	at org.apache.spark.ml.tree.impl.RandomForest$.run(RandomForest.scala:360)
+	at org.apache.spark.ml.classification.RandomForestClassifier.$anonfun$train$1(RandomForestClassifier.scala:173)
+	at org.apache.spark.ml.util.Instrumentation$.$anonfun$instrumented$1(Instrumentation.scala:226)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.ml.util.Instrumentation$.instrumented(Instrumentation.scala:226)
+	at org.apache.spark.ml.classification.RandomForestClassifier.train(RandomForestClassifier.scala:143)
+	at org.apache.spark.ml.classification.RandomForestClassifier.train(RandomForestClassifier.scala:47)
+	at org.apache.spark.ml.Predictor.fit(Predictor.scala:115)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.OutOfMemoryError: Java heap space
+
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 5.0 in stage 59.0 (TID 871) (10.255.255.254 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:)
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 4.0 in stage 59.0 (TID 870) (10.255.255.254 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:)
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 2.0 in stage 59.0 (TID 868) (10.255.255.254 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:)
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 7.0 in stage 59.0 (TID 873) (10.255.255.254 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:)
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 0.0 in stage 59.0 (TID 866) (10.255.255.254 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:)
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 6.0 in stage 59.0 (TID 872) (10.255.255.254 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:)
+26/12/08 19:16:08 WARN TaskSetManager: Lost task 1.0 in stage 59.0 (TID 867) (10.255.255.254 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/vahrmeeva/projects/hw6_bd/scripts/run_forest.py", line 174, in <module>
+    main()
+  File "/home/vahrmeeva/projects/hw6_bd/scripts/run_forest.py", line 111, in main
+    model, row = fit_eval(train, valid, seed, params, "grid",
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/scripts/run_forest.py", line 46, in fit_eval
+    model = rf.fit(train)
+            ^^^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/pyspark/ml/base.py", line 201, in fit
+    return self._fit(dataset)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/pyspark/ml/util.py", line 210, in wrapped
+    return f(self, dataset)
+           ^^^^^^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/pyspark/ml/wrapper.py", line 416, in _fit
+    java_model = self._fit_java(dataset)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/pyspark/ml/wrapper.py", line 412, in _fit_java
+    return self._java_obj.fit(dataset._jdf)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/py4j/java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/pyspark/errors/exceptions/captured.py", line 256, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "/home/vahrmeeva/projects/hw6_bd/.venv/lib/python3.12/site-packages/py4j/protocol.py", line 327, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling o213.fit.
+: org.apache.spark.SparkException: Job aborted due to stage failure: Task 3 in stage 59.0 failed 1 times, most recent failure: Lost task 3.0 in stage 59.0 (TID 869) (10.255.255.254 executor driver): java.lang.OutOfMemoryError: Java heap space
+
+Driver stacktrace:
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$3(DAGScheduler.scala:4568)
+	at scala.Option.getOrElse(Option.scala:201)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:4568)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:4560)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:4560)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:2054)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:2054)
+	at scala.Option.foreach(Option.scala:437)
+	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:2054)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:4839)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:4767)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:4756)
+	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:50)
+	at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:1549)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2499)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2520)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2539)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2564)
+	at org.apache.spark.rdd.RDD.$anonfun$collect$1(RDD.scala:1123)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:169)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:134)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:467)
+	at org.apache.spark.rdd.RDD.collect(RDD.scala:1122)
+	at org.apache.spark.rdd.PairRDDFunctions.$anonfun$collectAsMap$1(PairRDDFunctions.scala:740)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:169)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:134)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:467)
+	at org.apache.spark.rdd.PairRDDFunctions.collectAsMap(PairRDDFunctions.scala:739)
+	at org.apache.spark.ml.tree.impl.RandomForest$.findBestSplits(RandomForest.scala:751)
+	at org.apache.spark.ml.tree.impl.RandomForest$.runBagged(RandomForest.scala:228)
+	at org.apache.spark.ml.tree.impl.RandomForest$.run(RandomForest.scala:360)
+	at org.apache.spark.ml.classification.RandomForestClassifier.$anonfun$train$1(RandomForestClassifier.scala:173)
+	at org.apache.spark.ml.util.Instrumentation$.$anonfun$instrumented$1(Instrumentation.scala:226)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.ml.util.Instrumentation$.instrumented(Instrumentation.scala:226)
+	at org.apache.spark.ml.classification.RandomForestClassifier.train(RandomForestClassifier.scala:143)
+	at org.apache.spark.ml.classification.RandomForestClassifier.train(RandomForestClassifier.scala:47)
+	at org.apache.spark.ml.Predictor.fit(Predictor.scala:115)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.OutOfMemoryError: Java heap space
+

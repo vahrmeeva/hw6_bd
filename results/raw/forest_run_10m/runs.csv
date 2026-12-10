@@ -1,0 +1,16 @@
+stage,tag,numTrees,maxDepth,maxBins,minInstancesPerNode,bootstrap,subsamplingRate,featureSubsetStrategy,fit_s,transform_s,eval_s,total_nodes,valid_pr_auc,valid_roc_auc,valid_logloss,valid_ece,n_partitions
+sampling,single_tree,1,8,64,10,False,1.0,all,8.98,1.16,3.42,177,0.86945,0.97685,0.08589,0.00026,
+sampling,bagging_all_features,30,8,64,10,True,1.0,all,89.58,1.59,2.61,5438,0.8753,0.9805,0.08126,0.00299,
+sampling,sqrt_features_rate_1.0,30,8,64,10,True,1.0,sqrt,79.86,1.47,2.35,5404,0.92853,0.99117,0.07037,0.01421,
+sampling,sqrt_features_rate_0.3,30,8,64,10,True,0.3,sqrt,83.9,1.49,2.26,5696,0.92967,0.99148,0.06972,0.01429,
+sampling,sqrt_features_rate_0.1,30,8,64,10,True,0.1,sqrt,83.56,1.4,2.32,5934,0.93273,0.99204,0.06854,0.01483,
+grid,depth14_trees50,50,14,64,10,True,0.1,sqrt,615.49,6.54,9.19,163218,0.96967,0.99693,0.04224,0.00596,
+grid,depth14_trees20,20,14,64,10,True,0.1,sqrt,166.4,2.74,4.26,65274,0.96882,0.99683,0.04252,0.00565,
+grid,depth12_trees50,50,12,64,10,True,0.1,sqrt,421.73,6.26,7.01,94728,0.96633,0.99656,0.04564,0.00779,
+grid,depth12_trees20,20,12,64,10,True,0.1,sqrt,119.49,2.35,3.69,37932,0.96547,0.99647,0.04584,0.00747,
+grid,depth10_trees50,50,10,64,10,True,0.1,sqrt,266.79,3.33,3.98,36820,0.95686,0.99545,0.05347,0.01129,
+grid,depth10_trees20,20,10,64,10,True,0.1,sqrt,83.67,1.34,2.82,14774,0.9556,0.99528,0.05379,0.01086,
+partitions,,10,6,64,10,True,0.1,sqrt,20.52,,,,,,,,4
+partitions,,10,6,64,10,True,0.1,sqrt,12.85,,,,,,,,16
+partitions,,10,6,64,10,True,0.1,sqrt,14.51,,,,,,,,64
+partitions,,10,6,64,10,True,0.1,sqrt,18.73,,,,,,,,200
