@@ -46,7 +46,7 @@ def main():
         body.append(f"### {title}\n")
         body.append(md_table(p, cols) if p.exists() else f"(нет файла {rel})")
         body.append("")
-    report = ROOT / "report" / "report.md"
+    report = ROOT / "results" / "report.md"
     text = report.read_text(encoding="utf-8") if report.exists() else ""
     head = text.split(MARK)[0].rstrip() + "\n\n" + MARK + "\n\n"
     report.write_text(head + "\n".join(body) + "\n", encoding="utf-8")

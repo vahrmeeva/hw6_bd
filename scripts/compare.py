@@ -100,8 +100,8 @@ def main():
     ax2.set_title("Время")
     ax2.legend()
     fig.tight_layout()
-    (ROOT / "report" / "figures").mkdir(parents=True, exist_ok=True)
-    fig.savefig(ROOT / "report" / "figures" / f"{a.out}.png", dpi=130)
+    (ROOT / "results" / "figures").mkdir(parents=True, exist_ok=True)
+    fig.savefig(ROOT / "results" / "figures" / f"{a.out}.png", dpi=130)
 
 
 if __name__ == "__main__":

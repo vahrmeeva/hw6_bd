@@ -5,15 +5,16 @@ from pyspark.sql import functions as F
 FEATURE_COLS = ["x1", "x2", "x3", "x4", "x5"]
 
 
-def _unit_hash(name):
-    """Детерминированное число из [0, 1) по id и имени колонки."""
-    return F.pmod(F.xxhash64("id", F.lit(name)), F.lit(1_000_000)) / F.lit(1_000_000.0)
+def _unit_hash(name, seed=0):
+    """Число из [0, 1) по id, имени колонки и seed генератора (seed=0 даёт прежние данные)."""
+    salt = name if not seed else f"{name}#{seed}"
+    return F.pmod(F.xxhash64("id", F.lit(salt)), F.lit(1_000_000)) / F.lit(1_000_000.0)
 
 
-def make_dataset(spark, n_rows, n_partitions, pos_threshold):
+def make_dataset(spark, n_rows, n_partitions, pos_threshold, seed=0):
     data = spark.range(n_rows).repartition(n_partitions)
     for name in FEATURE_COLS + ["noise"]:
-        data = data.withColumn(name, _unit_hash(name))
+        data = data.withColumn(name, _unit_hash(name, seed))
     score = (
         2 * F.col("x1") - 1.3 * F.col("x2") + F.sin(6 * F.col("x3"))
         + 0.8 * F.col("x4") * F.col("x5") + 0.4 * (F.col("noise") - 0.5)

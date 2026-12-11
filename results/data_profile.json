@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "generator": {
+    "type": "xxhash64(id, salt)",
+    "generator_seed": 0,
+    "salts": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "noise",
+      "split"
+    ],
+    "note": "seed=0 даёт те же данные, что использовались во всех прогонах"
+  },
+  "columns": {
+    "id": "bigint, стабильный идентификатор",
+    "features": "вектор x1..x5, double в [0, 1)",
+    "label": "double 0/1: score > pos_threshold"
+  },
+  "label_rule": "2*x1 - 1.3*x2 + sin(6*x3) + 0.8*x4*x5 + 0.4*(noise-0.5) > pos_threshold",
+  "pos_threshold": 2.0,
+  "n_rows": 10000000,
+  "split_rule": "pmod(xxhash64(id, 'split'), 100): <70 train, 70-84 valid, >=85 test",
+  "splits": {
+    "train": {
+      "rows": 6998732,
+      "positives": 593715,
+      "pos_rate": 0.08483179524519584,
+      "distinct_ids": 6998732,
+      "n_partitions": 200
+    },
+    "valid": {
+      "rows": 1499922,
+      "positives": 126932,
+      "pos_rate": 0.08462573387149465,
+      "distinct_ids": 1499922,
+      "n_partitions": 200
+    },
+    "test": {
+      "rows": 1501346,
+      "positives": 127243,
+      "pos_rate": 0.08475261531985298,
+      "distinct_ids": 1501346,
+      "n_partitions": 200
+    }
+  },
+  "disjoint": {
+    "total_rows": 10000000,
+    "distinct_ids_total": 10000000,
+    "ok": true
+  }
+}

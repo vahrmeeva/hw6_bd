@@ -67,7 +67,7 @@ def main():
     cfg = apply_overrides(load_config(args.config), args.set)
     out_dir = ROOT / cfg["results_dir"] / args.out
     out_dir.mkdir(parents=True, exist_ok=True)
-    (ROOT / "report" / "figures").mkdir(parents=True, exist_ok=True)
+    (ROOT / "results" / "figures").mkdir(parents=True, exist_ok=True)
 
     spark = get_spark(cfg)
     d = cfg["data"]
@@ -130,7 +130,7 @@ def main():
     axes[0].set_ylabel("logloss на valid")
     axes[0].set_ylim(ref_loss * 0.97, ref_loss * 2.0)
     fig.tight_layout()
-    fig.savefig(ROOT / "report" / "figures" / "sgd_study.png", dpi=130)
+    fig.savefig(ROOT / "results" / "figures" / "sgd_study.png", dpi=130)
     spark.stop()
 
 

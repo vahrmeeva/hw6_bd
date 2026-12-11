@@ -1,0 +1,191 @@
+{
+  "created": "2026-12-11T02:05:39",
+  "data": {
+    "n_rows": 10000000,
+    "schema_version": "1.0",
+    "splits": {
+      "train": {
+        "rows": 6998732,
+        "positives": 593715,
+        "pos_rate": 0.08483179524519584,
+        "distinct_ids": 6998732,
+        "n_partitions": 200
+      },
+      "valid": {
+        "rows": 1499922,
+        "positives": 126932,
+        "pos_rate": 0.08462573387149465,
+        "distinct_ids": 1499922,
+        "n_partitions": 200
+      },
+      "test": {
+        "rows": 1501346,
+        "positives": 127243,
+        "pos_rate": 0.08475261531985298,
+        "distinct_ids": 1501346,
+        "n_partitions": 200
+      }
+    },
+    "generator_seed": 0
+  },
+  "resources": {
+    "spark_master": "local[8]",
+    "driver_memory": "7g",
+    "partitions": {
+      "sgd": 32,
+      "spark_lr": 32,
+      "forest": 8
+    },
+    "logical_cpus": 18,
+    "wsl_mem_total_gb": 9.7
+  },
+  "protocol": {
+    "primary_metric": "PR-AUC",
+    "selection_data": "valid",
+    "test_used_for_selection": false,
+    "repeats": {
+      "sgd_and_lr": 3,
+      "forest": 3
+    }
+  },
+  "models": {
+    "Spark LR": {
+      "params": "regParam=2e-05, elasticNetParam=0, maxIter=100",
+      "threshold": 0.25,
+      "threshold_rule": "максимум F1 на valid по сетке 0.05..0.95",
+      "test": {
+        "pr_auc": 0.6914310364702432,
+        "roc_auc": 0.9675291869872853,
+        "logloss": 0.12811630730097823,
+        "ece": 0.015977739686552812,
+        "precision": 0.5816422952446197,
+        "recall": 0.7739993555637639,
+        "f1": 0.6641736943085375,
+        "accuracy": 0.9336628598604186,
+        "base_rate": 0.08475261531985298
+      },
+      "fit_s_all": [
+        6.129,
+        3.025,
+        2.828
+      ],
+      "fit_s_median": 3.025,
+      "predict_test_s_all": [
+        1.008,
+        0.487,
+        0.43
+      ],
+      "predict_test_s_median": 0.487,
+      "repeats": 3,
+      "tuning": {
+        "n_fits": 0,
+        "total_s": 0.0,
+        "definition": "не подбирался: regParam = 2*l2 из подбора SGD"
+      },
+      "coef": [
+        9.578255411837361,
+        -5.977788838313319,
+        -6.414374932838421,
+        1.9080098239021421,
+        1.8966436934593667
+      ],
+      "coef_same_direction_as_sgd": true
+    },
+    "SGD LR (наша)": {
+      "params": "lr=32.0, decay=0.01, l2=1e-05, batch=0.05, patience=6",
+      "threshold": 0.25,
+      "threshold_rule": "максимум F1 на valid по сетке 0.05..0.95",
+      "test": {
+        "pr_auc": 0.6914309653816895,
+        "roc_auc": 0.9675381932648901,
+        "logloss": 0.12811660157819296,
+        "ece": 0.015885657743005713,
+        "precision": 0.5811320754716981,
+        "recall": 0.774580919972022,
+        "f1": 0.6640547360052284,
+        "accuracy": 0.9335776030308803,
+        "base_rate": 0.08475261531985298
+      },
+      "fit_s_all": [
+        89.759,
+        92.929,
+        88.961
+      ],
+      "fit_s_median": 89.759,
+      "predict_test_s_all": [
+        2.794,
+        2.977,
+        2.874
+      ],
+      "predict_test_s_median": 2.874,
+      "repeats": 3,
+      "tuning": {
+        "n_fits": 9,
+        "total_s": 784.7,
+        "definition": "сумма циклов обучения прогонов lr и l2 (с проверочными оценками) + число прогонов * медиана подготовки данных"
+      },
+      "coef": [
+        9.63465137593158,
+        -6.036902830271237,
+        -6.467445369567467,
+        1.9229289730316859,
+        1.9227026845826216
+      ],
+      "stop_reason": "early_stopping"
+    },
+    "Random Forest": {
+      "params": "numTrees=50, maxDepth=14, maxBins=64, minInstancesPerNode=10, bootstrap=True, subsamplingRate=0.1, featureSubsetStrategy=sqrt",
+      "threshold": 0.4,
+      "threshold_rule": "максимум F1 на valid по сетке 0.05..0.95",
+      "test": {
+        "pr_auc": 0.9699692043900534,
+        "roc_auc": 0.9969388960671195,
+        "logloss": 0.04221521962834117,
+        "ece": 0.00610764932698556,
+        "precision": 0.8790265016326221,
+        "recall": 0.9097474910211171,
+        "f1": 0.8941231901688853,
+        "accuracy": 0.9817397188922473,
+        "base_rate": 0.08475261531985298
+      },
+      "fit_s_all": [
+        413.881,
+        423.823,
+        426.866
+      ],
+      "fit_s_median": 423.823,
+      "predict_test_s_all": [
+        13.072,
+        12.494,
+        12.866
+      ],
+      "predict_test_s_median": 12.866,
+      "repeats": 3,
+      "tuning": {
+        "n_fits": 15,
+        "total_s": 3127.6,
+        "definition": "сумма обучение+прогноз+метрики на valid по всем прогонам выборок и сетки (runs: forest_run_10m, forest_run_10m_all)"
+      },
+      "forest": {
+        "num_trees": 50,
+        "max_depth_actual": 14,
+        "mean_depth": 14.0,
+        "total_nodes": 163218,
+        "feature_importances": {
+          "x1": 0.29300821907321106,
+          "x2": 0.21503770194895938,
+          "x3": 0.38978131726483817,
+          "x4": 0.05165186673748419,
+          "x5": 0.05052089497550706
+        }
+      },
+      "selection": {
+        "source_run": "forest_run_10m",
+        "tag": "depth14_trees50",
+        "valid_pr_auc": 0.96967,
+        "valid_logloss": 0.04224,
+        "fit_s_in_selection": 615.49
+      }
+    }
+  }
+}

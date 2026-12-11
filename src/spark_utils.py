@@ -24,6 +24,8 @@ def get_spark(cfg):
         .config("spark.sql.adaptive.enabled", "false")  # число разделов не меняется само
         .config("spark.sql.session.timeZone", "UTC")
         .config("spark.ui.showConsoleProgress", "true")
+        .config("spark.ui.retainedStages", "5000")
+        .config("spark.ui.retainedJobs", "5000")
         .getOrCreate()
     )
     spark.sparkContext.setLogLevel("WARN")

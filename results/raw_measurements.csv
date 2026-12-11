@@ -1,0 +1,10 @@
+model,repeat,fit_s,predict_test_s,n_train_rows,partitions,spark_master,driver_memory,prepare_s,train_loop_s,steps,stop_reason
+Spark LR,1,6.129,1.008,6998732,32,local[8],7g,,,,
+Spark LR,2,3.025,0.487,6998732,32,local[8],7g,,,,
+Spark LR,3,2.828,0.43,6998732,32,local[8],7g,,,,
+SGD LR (наша),1,89.759,2.794,6998732,32,local[8],7g,12.841,76.913,175,early_stopping
+SGD LR (наша),2,92.929,2.977,6998732,32,local[8],7g,16.676,76.243,175,early_stopping
+SGD LR (наша),3,88.961,2.874,6998732,32,local[8],7g,12.341,76.611,175,early_stopping
+Random Forest,1,413.881,13.072,6998732,8,local[8],7g,,,,
+Random Forest,2,423.823,12.494,6998732,8,local[8],7g,,,,
+Random Forest,3,426.866,12.866,6998732,8,local[8],7g,,,,

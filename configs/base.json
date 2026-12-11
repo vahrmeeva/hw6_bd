@@ -14,7 +14,8 @@
     "split": {
       "train_upper": 70,
       "valid_upper": 85
-    }
+    },
+    "seed": 0
   },
   "sgd": {
     "l2": 1e-05,
@@ -49,5 +50,8 @@
         20
       ]
     }
+  },
+  "benchmark": {
+    "spark_lr_partitions": 32
   }
 }
